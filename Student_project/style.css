@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:burlywood;
+    font-family: Arial, sans-serif;
+}
+header a{
+    text-decoration:none;
+    font-size: 30px;
+    color:#004d40;
+    float:left;
+    margin-left:20px;
+    margin-top:-2%;
+
+}
+
+nav ul{
+    list-style-type: none;
+    overflow: hidden;
+    margin-top: 60px;
+   
+
+}
+
+ul li a{
+    text-decoration:none;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px;
+    float: right;
+    margin-right: 20px;
+    transition: all 0.5s ease;
+}
+ul li a:hover{
+    transform: scale(0.5s);
+    color:aqua;
+}
+.container h2{
+    float: right;
+    margin-right: 25%;
+    margin-top:50px;
+    font-size: 35px;
+    font-family: "Verdana, Geneva, Tahoma, sans-serif";
+    
+
+}
+.container p{
+    float: left;
+    margin-left: 30%;
+    margin-top:60px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+
+}
+.container a{
+    float:right;
+    margin-right: 62%;
+    margin-top:2%;
+    text-decoration: none;
+    color: #ccc;
+    background-color: black;
+    padding:12px;
+    border-radius: 10px;
+    text-align: center;
+    transition:all 0.5s ease;
+}
+.container a:hover{
+    
+    color: aqua;
+}
+
+.header h1{
+
+    font-size: 40px;
+    float: left;
+    margin-left: 39%;
+    margin-top: 5%;
+    font-family: "Verdana, Geneva, Tahoma, sans-serif";
+
+}
+.create{
+    margin-top: 15%;
+    text-align: left;
+    margin-left: 38%;
+    background-color: #004d40;
+    color: #ccc;
+    width: 25%;
+    height: 620px;
+    border-radius: 12px;
+}
+.create label,input[type="text"]{
+    width: 60%;
+    padding:15px;
+    margin-left: 70px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px 8px;
+    
+}
+.create label{
+    float: left;
+    margin-top: -2px;
+}
+.create input[type="text"]{
+    float: left;
+    margin-top: -10px;
+}
+
+
+.create button{
+    padding: 14px 20px;
+    margin-left: 35%;
+    border-radius: 12px;
+
+}
+table{
+    float: left;
+    margin-left: 23%;
+    margin-top: 10%;
+    border-spacing: 0 5px;
+    
+}
+.table{
+    float: left;
+    margin-left: 28%;
+    margin-top: 10%;
+    border-spacing: 0 5px;
+    
+}
+th,td{
+    padding: 0.6rem 0.8rem;
+}
+tr:not(:first-child){
+    background-color: white;
+}
+tr:not(:first-child):hover{
+    cursor: pointer;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.btn_action{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+.btn_delete{
+    padding: 10px 20px;
+    background-color: #004d40;
+    color: #ccc;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.5s ease;
+}
+.btn_update{
+    padding: 10px 20px;
+    background-color: #004d40;
+    color: #ccc;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.5s ease;
+}
+.upt{
+    float: left;
+    margin-left: 37%;
+    margin-top: -10%;
+    font-size: 25px;
+    font-family: "Verdana, Geneva, Tahoma, sans-serif";
+}
+.update_form{
+    margin-top: 20%;
+    text-align: left;
+    margin-left: 35%;
+    background-color: #004d40;
+    color: #ccc;
+    width: 25%;
+    height: 650px;
+    border-radius: 12px;
+}
+.update_form label,input[type="text"]{
+    width: 60%;
+    padding:15px;
+    margin-left: 70px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px 8px;
+    
+}
+.update_form label{
+    float: left;
+    margin-top: -10px;
+}
+.update_form input[type="text"]{
+    float: left;
+    margin-top: -10px;
+}
+.save_btn{
+    padding: 14px 20px;
+    margin-left: 32%;
+    border-radius: 12px;
+}
+.cancel_btn{
+    text-decoration: none;
+    color: #ccc;
+    background-color: black;
+    padding:12px;
+    border-radius: 10px;
+    text-align: center;
+    transition:all 0.5s ease;
+     margin-left: 38%;
+}
